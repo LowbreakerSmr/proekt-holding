@@ -1,17 +1,53 @@
-const picker = document.querySelector('#project-picker');
-const projects = Array.from(document.querySelectorAll('.project'));
 const requestDialog = document.querySelector('#request-dialog');
 const thanksDialog = document.querySelector('#thanks-dialog');
 const photoDialog = document.querySelector('#photo-dialog');
 const modalBody = document.querySelector('#modal-body');
 
-function updateProject() {
+const projectFilters = document.querySelector('.project-filters');
+const projectFilterButtons = [...projectFilters.querySelectorAll('[data-filter]')];
+const projects = [...document.querySelectorAll('#projects .project')];
+const projectCount = document.querySelector('.project-count');
+
+function filterProjects(category) {
+  let visible = 0;
   for (const project of projects) {
-    project.hidden = project.id !== picker.value;
+    project.hidden = category !== 'all' && project.dataset.category !== category;
+    if (!project.hidden) visible++;
   }
+  for (const button of projectFilterButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === category));
+  }
+  projectCount.textContent = 'Показано ' + visible + ' из ' + projects.length;
 }
-picker.addEventListener('change', updateProject);
-updateProject();
+
+projectFilters.hidden = false;
+projectFilters.addEventListener('click', event => {
+  const button = event.target.closest('[data-filter]');
+  if (button) filterProjects(button.dataset.filter);
+});
+filterProjects('all');
+
+function revealLinkedProject() {
+  if (!/^#project-\d+$/.test(location.hash)) return;
+  const project = document.getElementById(location.hash.slice(1));
+  if (!project) return;
+
+  if (project.hidden) filterProjects('all');
+  const details = project.querySelector('.project-details');
+  details.open = true;
+  details.querySelector('summary').focus({ preventScroll: true });
+  project.scrollIntoView();
+}
+window.addEventListener('hashchange', revealLinkedProject);
+for (const link of document.querySelectorAll('.featured-project')) {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.hash !== location.hash) return;
+    event.preventDefault();
+    revealLinkedProject();
+  });
+}
+revealLinkedProject();
+
 
 document.addEventListener('click', event => {
   const trigger = event.target.closest('[data-request]');
@@ -19,9 +55,10 @@ document.addEventListener('click', event => {
     const template = document.getElementById('form-' + trigger.dataset.request);
     modalBody.replaceChildren(template.content.cloneNode(true));
     const form = modalBody.querySelector('form');
-    form.dataset.subject = trigger.dataset.subject;
+    form.dataset.subject = trigger.dataset.subject || '';
     if (trigger.dataset.subject) {
       const subject = document.createElement('p');
+      subject.className = 'modal-subject';
       subject.textContent = trigger.dataset.subject;
       form.querySelector('h3').after(subject);
     }
@@ -95,6 +132,44 @@ document.addEventListener('submit', async event => {
 
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const heroVideo = document.querySelector('.hero-video');
+const heroVideoControl = document.querySelector('.hero-video-control');
+
+function updateHeroVideoControl() {
+  heroVideoControl.textContent = heroVideo.paused ? 'Воспроизвести видео' : 'Пауза видео';
+}
+
+async function playHeroVideo() {
+  if (!heroVideo.getAttribute('src')) heroVideo.src = heroVideo.dataset.src;
+  try {
+    await heroVideo.play();
+  } catch {
+    updateHeroVideoControl();
+  }
+}
+
+heroVideo.addEventListener('playing', () => heroVideo.classList.add('is-playing'));
+heroVideo.addEventListener('play', updateHeroVideoControl);
+heroVideo.addEventListener('pause', updateHeroVideoControl);
+heroVideo.addEventListener('error', () => {
+  heroVideo.classList.remove('is-playing');
+  heroVideoControl.hidden = true;
+});
+heroVideoControl.addEventListener('click', () => {
+  if (heroVideo.paused) playHeroVideo();
+  else heroVideo.pause();
+});
+reduceMotion.addEventListener('change', event => {
+  if (event.matches) {
+    heroVideo.pause();
+    heroVideo.classList.remove('is-playing');
+  }
+});
+
+heroVideoControl.hidden = false;
+if (!reduceMotion.matches) playHeroVideo();
+
+
 const header = document.querySelector('.site-header');
 const menu = [...header.querySelectorAll('nav a')];
 const menuSections = menu.map(link => document.querySelector(link.hash));
@@ -165,8 +240,17 @@ const featureObserver = new IntersectionObserver(entries => {
     }
   }
 }, { threshold: 0.15 });
-for (const feature of document.querySelectorAll('.features details')) {
+const featureButtons = [...document.querySelectorAll('.features .feature')];
+const featureTexts = featureButtons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+for (const [index, feature] of featureButtons.entries()) {
   featureObserver.observe(feature);
+  feature.addEventListener('click', () => {
+    for (const [item, button] of featureButtons.entries()) {
+      const selected = item === index;
+      button.setAttribute('aria-pressed', String(selected));
+      featureTexts[item].hidden = !selected;
+    }
+  });
 }
 
 function mountCarousel(track, label, showDots) {
@@ -188,6 +272,7 @@ function mountCarousel(track, label, showDots) {
   const previous = control('‹', 'Предыдущая карточка');
   const dots = showDots ? slides.map((slide, index) =>
     control('•', 'Перейти к карточке ' + (index + 1))) : [];
+  for (const dot of dots) dot.classList.add('carousel-dot');
   const next = control('›', 'Следующая карточка');
   track.after(controls);
 

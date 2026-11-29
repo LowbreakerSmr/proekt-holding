@@ -4,15 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Проектирование объектов любой сложности в Самарской и Оренбургской областях.">
-<title>ПРОЕКТ Холдинг</title><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<title>ПРОЕКТ Холдинг</title><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png"><link rel="stylesheet" href="assets/fonts/google-fonts.css"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
 <body id="top">
-<header class="site-header"><div class="wrap navbar"><a class="brand" href="#top"><img src="assets/logo2.png" alt="ПРОЕКТ Холдинг"></a>
-<nav aria-label="Основное меню"><a href="#s-services">Услуги</a><a href="#s-features">Преимущества</a><a href="#s-portfolio">Портфолио</a><a href="#s-sert">Отзывы и сертификаты</a><a href="#contacts">Контакты</a></nav><a class="header-phone" href="tel:+79619084948">8 961 908 49 48</a></div></header>
+<header class="site-header"><div class="wrap navbar">
+  <a class="brand" href="#top"><img src="assets/logo2.png" srcset="assets/logo2@2x.png 2x" width="175" height="44" alt="ПРОЕКТ Холдинг"></a>
+  <nav aria-label="Основное меню"><a href="#s-services">Услуги</a><a href="#s-features">Преимущества</a><a href="#s-portfolio">Портфолио</a><a href="#s-sert">Отзывы и сертификаты</a></nav>
+  <div class="header-callback"><a class="header-phone" href="tel:+79619084948">8 961 908 49 48</a><button type="button" data-request="cons">Получить консультацию</button></div>
+</div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid"><div><p class="strap">От замысла к воплощению за 10 дней</p><h1>Проектирование объектов любой сложности</h1><p class="lead">В Самарской и Оренбургской областях</p><button class="button" type="button" data-request="cons" data-subject="">Получить консультацию</button></div>
+<section class="hero">
+<video id="hero-video" class="hero-video" data-src="assets/hero-construction.mp4" poster="assets/bg-screen1.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+<button class="hero-video-control" type="button" aria-controls="hero-video" hidden>Воспроизвести видео</button>
+<div class="wrap hero-grid"><div class="hexagon"><p class="strap">От замысла к воплощению за 10 дней</p><span class="hexagon-divider" aria-hidden="true"></span><h1>Проектирование объектов любой сложности</h1><p class="lead">В Самарской и Оренбургской областях</p><button class="button" type="button" data-request="cons" data-subject="">Получить консультацию</button></div>
 <form class="request" action="feedback.php" method="post" data-type="Первая форма"><h3>Оставьте заявку</h3><p>И получите расчёт и консультацию в течении часа</p>
 <label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
 <label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></div></section>
+<section id="featured-projects" class="section featured-section"><div class="wrap">
+<div class="featured-heading"><h2>Избранные проекты</h2><a class="button" href="#s-portfolio">Все проекты</a></div>
+<div class="featured-grid">
+  <a class="featured-project" href="#project-1">
+    <img src="assets/project1-preview.jpg" alt="" loading="lazy">
+    <span>ТЦ «Столяров»</span>
+  </a>
+  <a class="featured-project" href="#project-3">
+    <img src="assets/project3-preview.jpg" alt="" loading="lazy">
+    <span>СК «Олимпиец»</span>
+  </a>
+  <a class="featured-project" href="#project-4">
+    <img src="assets/project4-preview.jpg" alt="" loading="lazy">
+    <span>Жилой дом на Липовской</span>
+  </a>
+  <a class="featured-project" href="#project-6">
+    <img src="assets/project6-preview.jpg" alt="" loading="lazy">
+    <span>Межрайонная поликлиника</span>
+  </a>
+</div></div></section>
 <section id="facts" class="section "><div class="wrap"><h2>Факты в цифрах</h2><dl class="stats"><div><dt>Лет опыта работы</dt><dd class="fact-ring" style="--fact-progress: 25%"><span>25</span></dd></div><div><dt>Выполненных проектов</dt><dd class="fact-ring" style="--fact-progress: 50%"><span>185</span></dd></div><div><dt>Выигранных тендеров</dt><dd class="fact-ring" style="--fact-progress: 75%"><span>45</span></dd></div><div><dt>Более 15 высококвалифицированных сотрудников</dt><dd class="fact-ring" style="--fact-progress: 100%"><span>15</span></dd></div><div><dt>Процентов гарантия сроков</dt><dd class="fact-ring" style="--fact-progress: 100%"><span>100</span></dd></div></dl></div></section>
 <section id="s-services" class="section "><div class="wrap"><h2>Наши услуги</h2><div class="cards">
 <article class="card"><img src="assets/service-photo1.jpg" alt="" loading="lazy"><div><h3>Строительное проектирование и конструирование</h3><p>Выполнение проектов жилых домов, производственных, административных и общественных зданий.</p><button class="button" type="button" data-request="service" data-subject="Строительное проектирование и конструирование">Заказать услугу</button></div></article>
@@ -24,39 +50,322 @@
 <article class="card"><img src="assets/service-photo7.jpg" alt="" loading="lazy"><div><h3>Проектирование объектов Ростехнадзора</h3><p>Котельные, трансформаторные подстанции, дизельные электростанции. Объекты энергетики и транспорта.</p><button class="button" type="button" data-request="service" data-subject="Проектирование объектов Ростехнадзора">Заказать услугу</button></div></article>
 <article class="card"><img src="assets/service-photo8.jpg" alt="" loading="lazy"><div><h3>Разработка специальных разделов</h3><p>Составление сметной документации, разработка разделов ГОиЧС, СЭС, охраны окружающей среды.</p><button class="button" type="button" data-request="service" data-subject="Разработка специальных разделов">Заказать услугу</button></div></article>
 <article class="card"><img src="assets/service-photo9.jpg" alt="" loading="lazy"><div><h3>Инженерные изыскания для строительства</h3><p>Проведение работ для комплексного изучения природных условий района, площадки, участка, трассы проектируемого строительства, местных строительных материалов и т.д.</p><button class="button" type="button" data-request="service" data-subject="Инженерные изыскания для строительства">Заказать услугу</button></div></article></div></div></section>
-<section id="s-features" class="section tinted"><div class="wrap"><h2>Наши преимущества</h2><div class="features"><details name="advantages" open><summary>Колоссальный опыт работы</summary><p>ООО «ПРОЕКТ Холдинг» ведет свою деятельность с 1996, однако мы можем по праву считаться приемником ГУП «Облкоммунпроект» – организации, которая проектировала множество зданий в городах Бузулук и Оренбург с 1966 года, которые и по сей день радуют глаз жителей этих городов.</p></details>
-<details name="advantages"><summary>Широкий спектр услуг</summary><p>Наша компания предлагает широкий спектр услуг по проектированию, конструированию, инженерному и юридическому сопровождению строительства любых видов жилых и нежилых зданий, инженерных сетей и систем. Любые виды работ от дизайна интерьеров до прочностных расчетов и инженерных изысканий.</p></details>
-<details name="advantages"><summary>Умеренные цены</summary><p>Наша организация предлагает умеренные цены за услуги высокого качества, т.к. штат наших специалистов находится в г. Бузулук. К каждому проекту у нас строго индивидуальный подход, учитывающий все пожелания заказчика, удовлетворяющий все требования стандартов и законодательства.</p></details>
-<details name="advantages"><summary>Сжатые сроки</summary><p>Благодаря современным методам проектирования, большому опыту и профессионализму сотрудников, нам удается значительно сократить сроки проектирования зданий и инженерных коммуникаций. Сроки работ мы всегда прописываем в техническом задании и закрепляем в договоре, следовательно несем ответсвенность за их строгое соблюдение.</p></details>
-<details name="advantages"><summary>Профессионализм сотрудников</summary><p>Особое внимание мы уделяем кадровому вопросу – в нашей организации работает более 15 профессионалов. Все сотрудники имеют профильное высшее образование согласно своим должностным обязанностям и готовы к выполнению самых серьезных задач. К вашим услугам - инженеры-проектировщики, геодезисты, сметчики, архитекторы, дизайнеры и др.</p></details>
-<details name="advantages"><summary>Система контроля качества</summary><p>Вся наша деятельность основывается на постоянном совершенствовании и поддержании процессов, обеспечивающих высокое качество услуг. Особое внимание уделяется оснащению - в нашем случае это регулярно обновляемые версии AutoCAD и Architectural Desktop, а также электронной нормативной базы документов.</p></details>
-<details name="advantages"><summary>Пакет документов при сдаче проекта</summary><p>Сотрудничая с нами Вы получаете полный комплект документов, оформленный согласно всем нормативным требованиям. Помимо этого, мы выполняем сбор исходных данных и выполнение предпроектных работ, согласование со всеми заинтересованными организациями и сопровождение при строительстве объекта.</p></details>
-<details name="advantages"><summary>Сертификаты, разрешения, лицензии</summary><p>ООО «ПРОЕКТ Холдинг» имеет все необходимые сертификаты, свидетельства, лицензии и разрешения для осуществления всех видов деятельности, связанных с проектированием и расчетами, сопровождающими строительство жилых и нежилых зданий и инженерных сетей.</p></details></div></div></section>
+<section id="s-features" class="section" aria-labelledby="features-title"><div class="wrap features">
+<h2 id="features-title">Наши <strong>преимущества</strong></h2>
+<div class="features__list">
+  <button type="button" class="feature feature--item1" id="feature-1" aria-pressed="true" aria-controls="feature-text-1">
+    <span>Колоссальный<br>опыт работы</span>
+  </button>
+  <button type="button" class="feature feature--item2" id="feature-2" aria-pressed="false" aria-controls="feature-text-2">
+    <span>Широкий<br>спектр услуг</span>
+  </button>
+  <button type="button" class="feature feature--item3" id="feature-3" aria-pressed="false" aria-controls="feature-text-3">
+    <span>Умеренные<br>цены</span>
+  </button>
+  <button type="button" class="feature feature--item4" id="feature-4" aria-pressed="false" aria-controls="feature-text-4">
+    <span>Сжатые<br>сроки</span>
+  </button>
+</div>
+<div class="features__texts" aria-live="polite">
+  <p id="feature-text-1" aria-labelledby="feature-1">ООО «ПРОЕКТ Холдинг» ведет свою деятельность с 1996, однако мы можем по праву считаться приемником ГУП «Облкоммунпроект» – организации, которая проектировала множество зданий в городах Бузулук и Оренбург с 1966 года, которые и по сей день радуют глаз жителей этих городов.</p>
+  <p id="feature-text-2" aria-labelledby="feature-2" hidden>Наша компания предлагает широкий спектр услуг по проектированию, конструированию, инженерному и юридическому сопровождению строительства любых видов жилых и нежилых зданий, инженерных сетей и систем. Любые виды работ от дизайна интерьеров до прочностных расчетов и инженерных изысканий.</p>
+  <p id="feature-text-3" aria-labelledby="feature-3" hidden>Наша организация предлагает умеренные цены за услуги высокого качества, т.к. штат наших специалистов находится в г. Бузулук. К каждому проекту у нас строго индивидуальный подход, учитывающий все пожелания заказчика, удовлетворяющий все требования стандартов и законодательства.</p>
+  <p id="feature-text-4" aria-labelledby="feature-4" hidden>Благодаря современным методам проектирования, большому опыту и профессионализму сотрудников, нам удается значительно сократить сроки проектирования зданий и инженерных коммуникаций. Сроки работ мы всегда прописываем в техническом задании и закрепляем в договоре, следовательно несем ответсвенность за их строгое соблюдение.</p>
+  <p id="feature-text-5" aria-labelledby="feature-5" hidden>Особое внимание мы уделяем кадровому вопросу – в нашей организации работает более 15 профессионалов. Все сотрудники имеют профильное высшее образование согласно своим должностным обязанностям и готовы к выполнению самых серьезных задач. К вашим услугам - инженеры-проектировщики, геодезисты, сметчики, архитекторы, дизайнеры и др.</p>
+  <p id="feature-text-6" aria-labelledby="feature-6" hidden>Вся наша деятельность основывается на постоянном совершенствовании и поддержании процессов, обеспечивающих высокое качество услуг. Особое внимание уделяется оснащению - в нашем случае это регулярно обновляемые версии AutoCAD и Architectural Desktop, а также электронной нормативной базы документов.</p>
+  <p id="feature-text-7" aria-labelledby="feature-7" hidden>Сотрудничая с нами Вы получаете полный комплект документов, оформленный согласно всем нормативным требованиям. Помимо этого, мы выполняем сбор исходных данных и выполнение предпроектных работ, согласование со всеми заинтересованными организациями и сопровождение при строительстве объекта.</p>
+  <p id="feature-text-8" aria-labelledby="feature-8" hidden>ООО «ПРОЕКТ Холдинг» имеет все необходимые сертификаты, свидетельства, лицензии и разрешения для осуществления всех видов деятельности, связанных с проектированием и расчетами, сопровождающими строительство жилых и нежилых зданий и инженерных сетей.</p>
+</div>
+<div class="features__list">
+  <button type="button" class="feature feature--item5" id="feature-5" aria-pressed="false" aria-controls="feature-text-5">
+    <span>Профессионализм<br>сотрудников</span>
+  </button>
+  <button type="button" class="feature feature--item6" id="feature-6" aria-pressed="false" aria-controls="feature-text-6">
+    <span>Система контроля<br>качества</span>
+  </button>
+  <button type="button" class="feature feature--item7" id="feature-7" aria-pressed="false" aria-controls="feature-text-7">
+    <span>Пакет документов<br>при сдаче<br>проекта</span>
+  </button>
+  <button type="button" class="feature feature--item8" id="feature-8" aria-pressed="false" aria-controls="feature-text-8">
+    <span>Сертификаты,<br>разрешения,<br>лицензии</span>
+  </button>
+</div>
+</div></section>
 <section id="s-portfolio" class="section "><div class="wrap"><h2>Портфолио проектов</h2>
-<label class="project-picker">Список проектов<select id="project-picker" aria-controls="projects"><option value="project-1">ТЦ "Столяров"</option><option value="project-2">ТЦ "Талан"</option><option value="project-3">СК "Олимпиец"</option><option value="project-4">Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская</option><option value="project-5">Медицинский диагностический центр по ул. Пушкина</option><option value="project-6">Межрайонная поликлиника по ул. Пушкина</option><option value="project-7">ТД "Треолита" по ул. Комсомольская</option><option value="project-8">Детский дом творчества по ул. Ленина</option><option value="project-9">Индустриальный колледж по ул. 1 мая</option><option value="project-10">ООО "Газпром Межрегионгаз Оренбург" (бузулукский филиал) по ул. М. Горького</option><option value="project-11">Здание коммерческого банка по ул. О. Яроша/Ленина</option><option value="project-12">ТЦ "Марко" по ул. Ленина</option><option value="project-13">Жилой дом по ул.Центральная</option><option value="project-14">Многоквартирный 5-этажный жилой дом в 3 мкрн.</option><option value="project-15">ТЦ "Декор" по ул. Объездная</option><option value="project-16">ТЦ "Рассвет" по ул. Суворова</option><option value="project-17">Финансовый институт по ул. Суворова, главный корпус</option><option value="project-18">Финансовый институт по ул. Суворова, 2ой корпус</option><option value="project-19">ТЦ "Урал" по ул. Суворова</option><option value="project-20">Кафе в с. Н. Александровка</option><option value="project-21">Учебный центр по ул. Балтийская</option><option value="project-22">ТД "Волна" во 2ом мкрн.</option></select></label><div id="projects">
-<article class="project" id="project-1"><a class="photo" href="assets/project1.jpg" data-photo><img src="assets/project1-preview.jpg" alt="ТЦ &quot;Столяров&quot;" loading="lazy"></a><div><h3>ТЦ "Столяров"</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Столяров&quot;">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-2"><a class="photo" href="assets/project2.jpg" data-photo><img src="assets/project2-preview.jpg" alt="ТЦ &quot;Талан&quot;" loading="lazy"></a><div><h3>ТЦ "Талан"</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Талан&quot;">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-3"><a class="photo" href="assets/project3.jpg" data-photo><img src="assets/project3-preview.jpg" alt="СК &quot;Олимпиец&quot;" loading="lazy"></a><div><h3>СК "Олимпиец"</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li><li>Проектирование системы индивидуального отопления от блочно-модульной котельной.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="СК &quot;Олимпиец&quot;">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-4"><a class="photo" href="assets/project4.jpg" data-photo><img src="assets/project4-preview.jpg" alt="Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская" loading="lazy"></a><div><h3>Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская</h3><p><strong>Было сделано:</strong></p><ul><li>Разработка планов этажей и эскизный проект.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-5"><a class="photo" href="assets/project5.jpg" data-photo><img src="assets/project5-preview.jpg" alt="Медицинский диагностический центр по ул. Пушкина" loading="lazy"></a><div><h3>Медицинский диагностический центр по ул. Пушкина</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Медицинский диагностический центр по ул. Пушкина">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-6"><a class="photo" href="assets/project6.jpg" data-photo><img src="assets/project6-preview.jpg" alt="Межрайонная поликлиника по ул. Пушкина" loading="lazy"></a><div><h3>Межрайонная поликлиника по ул. Пушкина</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Межрайонная поликлиника по ул. Пушкина">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-7"><a class="photo" href="assets/project7.jpg" data-photo><img src="assets/project7-preview.jpg" alt="ТД &quot;Треолита&quot; по ул. Комсомольская" loading="lazy"></a><div><h3>ТД "Треолита" по ул. Комсомольская</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование системы индивидуального отопления.</li><li>Проектирование коммуникаций: газоснабжения, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТД &quot;Треолита&quot; по ул. Комсомольская">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-8"><a class="photo" href="assets/project8.jpg" data-photo><img src="assets/project8-preview.jpg" alt="Детский дом творчества по ул. Ленина" loading="lazy"></a><div><h3>Детский дом творчества по ул. Ленина</h3><p><strong>Было сделано:</strong></p><ul><li>Проект реконструкции здания с увеличением площадей.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Детский дом творчества по ул. Ленина">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-9"><a class="photo" href="assets/project9.jpg" data-photo><img src="assets/project9-preview.jpg" alt="Индустриальный колледж по ул. 1 мая" loading="lazy"></a><div><h3>Индустриальный колледж по ул. 1 мая</h3><p><strong>Было сделано:</strong></p><ul><li>Проект реконструкции здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Индустриальный колледж по ул. 1 мая">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-10"><a class="photo" href="assets/project10.jpg" data-photo><img src="assets/project10-preview.jpg" alt="ООО &quot;Газпром Межрегионгаз Оренбург&quot; (бузулукский филиал) по ул. М. Горького" loading="lazy"></a><div><h3>ООО "Газпром Межрегионгаз Оренбург" (бузулукский филиал) по ул. М. Горького</h3><p><strong>Было сделано:</strong></p><ul><li>Проект реконструкции здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления (индивидуальная котельная), вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ООО &quot;Газпром Межрегионгаз Оренбург&quot; (бузулукский филиал) по ул. М. Горького">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-11"><a class="photo" href="assets/project11.jpg" data-photo><img src="assets/project11-preview.jpg" alt="Здание коммерческого банка по ул. О. Яроша/Ленина" loading="lazy"></a><div><h3>Здание коммерческого банка по ул. О. Яроша/Ленина</h3><p><strong>Было сделано:</strong></p><ul><li>Проект реконструкции исторического здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Здание коммерческого банка по ул. О. Яроша/Ленина">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-12"><a class="photo" href="assets/project12.jpg" data-photo><img src="assets/project12-preview.jpg" alt="ТЦ &quot;Марко&quot; по ул. Ленина" loading="lazy"></a><div><h3>ТЦ "Марко" по ул. Ленина</h3><p><strong>Было сделано:</strong></p><ul><li>Проект реконструкции здания с увеличением площадей.</li><li>Проектирование архитектурно-строительной части.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Марко&quot; по ул. Ленина">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-13"><a class="photo" href="assets/project13.jpg" data-photo><img src="assets/project13-preview.jpg" alt="Жилой дом по ул.Центральная" loading="lazy"></a><div><h3>Жилой дом по ул.Центральная</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Жилой дом по ул.Центральная">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-14"><a class="photo" href="assets/project14.jpg" data-photo><img src="assets/project14-preview.jpg" alt="Многоквартирный 5-этажный жилой дом в 3 мкрн." loading="lazy"></a><div><h3>Многоквартирный 5-этажный жилой дом в 3 мкрн.</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Многоквартирный 5-этажный жилой дом в 3 мкрн.">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-15"><a class="photo" href="assets/project15.jpg" data-photo><img src="assets/project15-preview.jpg" alt="ТЦ &quot;Декор&quot; по ул. Объездная" loading="lazy"></a><div><h3>ТЦ "Декор" по ул. Объездная</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Декор&quot; по ул. Объездная">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-16"><a class="photo" href="assets/project16.jpg" data-photo><img src="assets/project16-preview.jpg" alt="ТЦ &quot;Рассвет&quot; по ул. Суворова" loading="lazy"></a><div><h3>ТЦ "Рассвет" по ул. Суворова</h3><p><strong>Было сделано:</strong></p><ul><li>Проект реконструкции здания магазина под торговый центр.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Рассвет&quot; по ул. Суворова">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-17"><a class="photo" href="assets/project17.jpg" data-photo><img src="assets/project17-preview.jpg" alt="Финансовый институт по ул. Суворова, главный корпус" loading="lazy"></a><div><h3>Финансовый институт по ул. Суворова, главный корпус</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Финансовый институт по ул. Суворова, главный корпус">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-18"><a class="photo" href="assets/project18.jpg" data-photo><img src="assets/project18-preview.jpg" alt="Финансовый институт по ул. Суворова, 2ой корпус" loading="lazy"></a><div><h3>Финансовый институт по ул. Суворова, 2ой корпус</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Финансовый институт по ул. Суворова, 2ой корпус">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-19"><a class="photo" href="assets/project19.jpg" data-photo><img src="assets/project19-preview.jpg" alt="ТЦ &quot;Урал&quot; по ул. Суворова" loading="lazy"></a><div><h3>ТЦ "Урал" по ул. Суворова</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование системы индивидуального отопления с установкой газовой котельной на этажах.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Урал&quot; по ул. Суворова">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-20"><a class="photo" href="assets/project20.jpg" data-photo><img src="assets/project20-preview.jpg" alt="Кафе в с. Н. Александровка" loading="lazy"></a><div><h3>Кафе в с. Н. Александровка</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Кафе в с. Н. Александровка">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-21"><a class="photo" href="assets/project21.jpg" data-photo><img src="assets/project21-preview.jpg" alt="Учебный центр по ул. Балтийская" loading="lazy"></a><div><h3>Учебный центр по ул. Балтийская</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="Учебный центр по ул. Балтийская">Узнать стоимость моего проекта</button></div></article>
-<article class="project" id="project-22"><a class="photo" href="assets/project22.jpg" data-photo><img src="assets/project22-preview.jpg" alt="ТД &quot;Волна&quot; во 2ом мкрн." loading="lazy"></a><div><h3>ТД "Волна" во 2ом мкрн.</h3><p><strong>Было сделано:</strong></p><ul><li>Проектирование системы газоснабжения встроенной котельной.</li></ul><button class="button" type="button" data-request="getproject-price" data-subject="ТД &quot;Волна&quot; во 2ом мкрн.">Узнать стоимость моего проекта</button></div></article></div></div></section>
-<section id="work" class="section tinted"><div class="wrap"><h2>Виды работ</h2><ul class="work"><li>Газоснабжение</li><li>Проектирование систем пожарной безопасности</li><li>Проектирование сетей электроснабжения</li><li>Подготовка генерального плана земельного участка</li><li>Проектирование систем водоснабжения и канализации</li><li>Проектирование инженерных систем отопления, вентиляции, кондиционирования, теплоснабжения и холодоснабжения</li></ul><a class="button" href="assets/allworks.pdf" target="_blank" rel="noopener">Посмотреть полный перечень работ (PDF)</a></div></section>
+<div class="project-filters" role="group" aria-label="Тип объекта" hidden>
+  <button type="button" data-filter="all" aria-controls="projects" aria-pressed="true">Все</button>
+  <button type="button" data-filter="commercial" aria-controls="projects" aria-pressed="false">Торговые и коммерческие</button>
+  <button type="button" data-filter="residential" aria-controls="projects" aria-pressed="false">Жилые</button>
+  <button type="button" data-filter="medical" aria-controls="projects" aria-pressed="false">Медицинские</button>
+  <button type="button" data-filter="public" aria-controls="projects" aria-pressed="false">Общественные и спортивные</button>
+</div>
+<p class="project-count" role="status"></p>
+<div class="project-grid" id="projects">
+  <article class="project" id="project-1" data-category="commercial">
+    <a class="photo" href="assets/project1.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project1-preview.jpg" alt="ТЦ &quot;Столяров&quot;" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТЦ "Столяров"</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Столяров&quot;">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-2" data-category="commercial">
+    <a class="photo" href="assets/project2.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project2-preview.jpg" alt="ТЦ &quot;Талан&quot;" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТЦ "Талан"</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Талан&quot;">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-3" data-category="public">
+    <a class="photo" href="assets/project3.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project3-preview.jpg" alt="СК &quot;Олимпиец&quot;" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Общественные и спортивные</p>
+      <h3>СК "Олимпиец"</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li><li>Проектирование системы индивидуального отопления от блочно-модульной котельной.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="СК &quot;Олимпиец&quot;">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-4" data-category="residential">
+    <a class="photo" href="assets/project4.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project4-preview.jpg" alt="Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Жилые</p>
+      <h3>Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Разработка планов этажей и эскизный проект.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Жилой 5-этажный многоквартирный дом со встроенными торгово-офисными помещениями по ул. Липовская">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-5" data-category="medical">
+    <a class="photo" href="assets/project5.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project5-preview.jpg" alt="Медицинский диагностический центр по ул. Пушкина" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Медицинские</p>
+      <h3>Медицинский диагностический центр по ул. Пушкина</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Медицинский диагностический центр по ул. Пушкина">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-6" data-category="medical">
+    <a class="photo" href="assets/project6.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project6-preview.jpg" alt="Межрайонная поликлиника по ул. Пушкина" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Медицинские</p>
+      <h3>Межрайонная поликлиника по ул. Пушкина</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Межрайонная поликлиника по ул. Пушкина">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-7" data-category="commercial">
+    <a class="photo" href="assets/project7.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project7-preview.jpg" alt="ТД &quot;Треолита&quot; по ул. Комсомольская" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТД "Треолита" по ул. Комсомольская</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование системы индивидуального отопления.</li><li>Проектирование коммуникаций: газоснабжения, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТД &quot;Треолита&quot; по ул. Комсомольская">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-8" data-category="public">
+    <a class="photo" href="assets/project8.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project8-preview.jpg" alt="Детский дом творчества по ул. Ленина" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Общественные и спортивные</p>
+      <h3>Детский дом творчества по ул. Ленина</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проект реконструкции здания с увеличением площадей.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Детский дом творчества по ул. Ленина">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-9" data-category="public">
+    <a class="photo" href="assets/project9.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project9-preview.jpg" alt="Индустриальный колледж по ул. 1 мая" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Общественные и спортивные</p>
+      <h3>Индустриальный колледж по ул. 1 мая</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проект реконструкции здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Индустриальный колледж по ул. 1 мая">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-10" data-category="commercial">
+    <a class="photo" href="assets/project10.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project10-preview.jpg" alt="ООО &quot;Газпром Межрегионгаз Оренбург&quot; (бузулукский филиал) по ул. М. Горького" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ООО "Газпром Межрегионгаз Оренбург" (бузулукский филиал) по ул. М. Горького</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проект реконструкции здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления (индивидуальная котельная), вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ООО &quot;Газпром Межрегионгаз Оренбург&quot; (бузулукский филиал) по ул. М. Горького">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-11" data-category="commercial">
+    <a class="photo" href="assets/project11.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project11-preview.jpg" alt="Здание коммерческого банка по ул. О. Яроша/Ленина" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>Здание коммерческого банка по ул. О. Яроша/Ленина</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проект реконструкции исторического здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Здание коммерческого банка по ул. О. Яроша/Ленина">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-12" data-category="commercial">
+    <a class="photo" href="assets/project12.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project12-preview.jpg" alt="ТЦ &quot;Марко&quot; по ул. Ленина" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТЦ "Марко" по ул. Ленина</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проект реконструкции здания с увеличением площадей.</li><li>Проектирование архитектурно-строительной части.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Марко&quot; по ул. Ленина">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-13" data-category="residential">
+    <a class="photo" href="assets/project13.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project13-preview.jpg" alt="Жилой дом по ул.Центральная" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Жилые</p>
+      <h3>Жилой дом по ул.Центральная</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Жилой дом по ул.Центральная">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-14" data-category="residential">
+    <a class="photo" href="assets/project14.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project14-preview.jpg" alt="Многоквартирный 5-этажный жилой дом в 3 мкрн." loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Жилые</p>
+      <h3>Многоквартирный 5-этажный жилой дом в 3 мкрн.</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Многоквартирный 5-этажный жилой дом в 3 мкрн.">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-15" data-category="commercial">
+    <a class="photo" href="assets/project15.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project15-preview.jpg" alt="ТЦ &quot;Декор&quot; по ул. Объездная" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТЦ "Декор" по ул. Объездная</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Декор&quot; по ул. Объездная">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-16" data-category="commercial">
+    <a class="photo" href="assets/project16.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project16-preview.jpg" alt="ТЦ &quot;Рассвет&quot; по ул. Суворова" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТЦ "Рассвет" по ул. Суворова</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проект реконструкции здания магазина под торговый центр.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Рассвет&quot; по ул. Суворова">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-17" data-category="public">
+    <a class="photo" href="assets/project17.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project17-preview.jpg" alt="Финансовый институт по ул. Суворова, главный корпус" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Общественные и спортивные</p>
+      <h3>Финансовый институт по ул. Суворова, главный корпус</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Финансовый институт по ул. Суворова, главный корпус">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-18" data-category="public">
+    <a class="photo" href="assets/project18.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project18-preview.jpg" alt="Финансовый институт по ул. Суворова, 2ой корпус" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Общественные и спортивные</p>
+      <h3>Финансовый институт по ул. Суворова, 2ой корпус</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Финансовый институт по ул. Суворова, 2ой корпус">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-19" data-category="commercial">
+    <a class="photo" href="assets/project19.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project19-preview.jpg" alt="ТЦ &quot;Урал&quot; по ул. Суворова" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТЦ "Урал" по ул. Суворова</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование системы индивидуального отопления с установкой газовой котельной на этажах.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Урал&quot; по ул. Суворова">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-20" data-category="commercial">
+    <a class="photo" href="assets/project20.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project20-preview.jpg" alt="Кафе в с. Н. Александровка" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>Кафе в с. Н. Александровка</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Кафе в с. Н. Александровка">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-21" data-category="public">
+    <a class="photo" href="assets/project21.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project21-preview.jpg" alt="Учебный центр по ул. Балтийская" loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Общественные и спортивные</p>
+      <h3>Учебный центр по ул. Балтийская</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="Учебный центр по ул. Балтийская">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article>
+  <article class="project" id="project-22" data-category="commercial">
+    <a class="photo" href="assets/project22.jpg" data-photo aria-label="Увеличить фото проекта"><img src="assets/project22-preview.jpg" alt="ТД &quot;Волна&quot; во 2ом мкрн." loading="lazy"></a>
+    <div class="project-body">
+      <p class="project-category">Торговые и коммерческие</p>
+      <h3>ТД "Волна" во 2ом мкрн.</h3>
+      <details class="project-details">
+        <summary>Какие работы выполнены</summary>
+        <ul><li>Проектирование системы газоснабжения встроенной котельной.</li></ul>
+        <button class="button" type="button" data-request="getproject-price" data-subject="ТД &quot;Волна&quot; во 2ом мкрн.">Обсудить похожий проект</button>
+      </details>
+    </div>
+  </article></div></div></section>
+<section id="work" class="section tinted"><div class="wrap"><h2>Виды работ</h2><div class="work-layout"><ul class="work"><li>Газоснабжение</li><li>Проектирование систем пожарной безопасности</li><li>Проектирование сетей электроснабжения</li><li>Подготовка генерального плана земельного участка</li><li>Проектирование систем водоснабжения и канализации</li><li>Проектирование инженерных систем отопления, вентиляции, кондиционирования, теплоснабжения и холодоснабжения</li></ul><img src="assets/house.jpg" alt="" loading="lazy"></div><a class="button" href="assets/allworks.pdf" target="_blank" rel="noopener">Посмотреть полный перечень работ (PDF)</a></div></section>
 <section id="s-sert" class="section "><div class="wrap"><h2>Наши отзывы и сертификаты</h2><div class="documents"><a class="photo" href="assets/review1.jpg" data-photo><img src="assets/review1-preview.jpg" alt="Отзывы и сертификаты · документ 1" loading="lazy"></a><a class="photo" href="assets/review2.jpg" data-photo><img src="assets/review2-preview.jpg" alt="Отзывы и сертификаты · документ 2" loading="lazy"></a><a class="photo" href="assets/review3.jpg" data-photo><img src="assets/review3-preview.jpg" alt="Отзывы и сертификаты · документ 3" loading="lazy"></a><a class="photo" href="assets/review5.jpg" data-photo><img src="assets/review5-preview.jpg" alt="Отзывы и сертификаты · документ 4" loading="lazy"></a><a class="photo" href="assets/review6.jpg" data-photo><img src="assets/review6-preview.jpg" alt="Отзывы и сертификаты · документ 5" loading="lazy"></a><a class="photo" href="assets/review4.jpg" data-photo><img src="assets/review4-preview.jpg" alt="Отзывы и сертификаты · документ 6" loading="lazy"></a><a class="photo" href="assets/review8.jpg" data-photo><img src="assets/review8-preview.jpg" alt="Отзывы и сертификаты · документ 7" loading="lazy"></a><a class="photo" href="assets/review7.jpg" data-photo><img src="assets/review7-preview.jpg" alt="Отзывы и сертификаты · документ 8" loading="lazy"></a></div></div></section>
 <section id="additional" class="section tinted"><div class="wrap"><h2>Дополнительные услуги</h2><ul class="additional"><li><p>
                             Хотите заказать проект жилого дома, дизайн интерьера квартиры, схему инженерных коммуникаций офисного центра или ландшафтный дизайн парковой зоны?
@@ -72,24 +381,36 @@
 <form class="request" action="feedback.php" method="post" data-type="Остались вопросы?"><h3>Остались вопросы?</h3><p>Обратитесь к профессионалам и мы возьмем на себя все трудности</p>
 <label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
 <label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></div></section></main>
-<footer id="contacts"><div class="wrap"><h2>Контакты</h2><div class="contact-grid"><div><h3>ПРОЕКТ Холдинг</h3><p>г. Бузулук, ул. Рабочая, 81</p><p><a href="mailto:info@proekt-holding.ru">info@proekt-holding.ru</a></p></div><ul><li>Директор, тел/факс <a href="tel:+73534230346">8 (35342) 3-03-46</a></li><li>Бухгалтерия <a href="tel:+73534230347">8 (35342) 3-03-47</a></li><li>Приёмная <a href="tel:+73534230350">8 (35342) 3-03-50</a></li><li>Телефон в Самаре <a href="tel:+79370712840">8-937-071-28-40</a></li></ul><div><button class="button" type="button" data-request="callback" data-subject="">Заказать звонок</button><p><a href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a></p></div></div><small>1996–2026 © Все права защищены</small></div></footer>
+<footer id="contacts" aria-label="Контакты"><div class="wrap">
+  <div class="footer-main">
+    <a class="footer-logo" href="#top"><img src="assets/logo.png" srcset="assets/logo@2x.png 2x" width="115" height="54" alt="ПРОЕКТ Холдинг"></a>
+    <p class="footer-contact">ПРОЕКТ Холдинг - проектирование объектов <br>любой сложности в Самарской и Оренбургской обл.<br><br>
+      г.Бузулук, ул. Рабочая, 81. Тел/факс: <a href="tel:+73534230346">8 (35342) 3-03-46</a> - директор<br>
+      <a href="tel:+73534230347">8 (35342) 3-03-47</a> - бухгалтерия, <a href="tel:+73534230350">8 (35342) 3-03-50</a> - приемная<br>
+      Телефон в Самаре: <a class="footer-samara" href="tel:+79370712840">8-937-071-28-40</a>
+    </p>
+    <div class="footer-actions"><button class="button" type="button" data-request="callback">Заказать звонок</button><a class="footer-privacy" href="assets/conf.pdf" target="_blank" rel="noopener">политика конфиденциальности</a></div>
+  </div>
+  <div class="footer-email"><a href="mailto:info@proekt-holding.ru">info@proekt-holding.ru</a></div>
+  <div class="footer-copyright"><small>1996–2026 © Все права защищены</small></div>
+</div></footer>
 <dialog id="request-dialog" aria-label="Заявка"><button type="button" class="close" data-close aria-label="Закрыть">×</button><div id="modal-body"></div></dialog>
-<dialog id="thanks-dialog" aria-labelledby="thanks-title"><div class="thanks-content"><h2 id="thanks-title">Спасибо!</h2><p>Ваша заявка принята.</p><button type="button" class="button" data-close>Закрыть</button></div></dialog>
+<dialog id="thanks-dialog" aria-labelledby="thanks-title"><button type="button" class="close" data-close aria-label="Закрыть">×</button><div class="thanks-content"><h2 id="thanks-title">Спасибо за заявку</h2><p>Наш специалист свяжется с Вами <br>в ближайшее время</p></div></dialog>
 <dialog id="photo-dialog" aria-label="Просмотр изображения"><button type="button" class="close" data-close aria-label="Закрыть">×</button><div class="photo-toolbar"><div class="photo-controls"><button type="button" data-photo-step="-1" aria-label="Предыдущее изображение">‹</button><span data-photo-count aria-live="polite"></span><button type="button" data-photo-step="1" aria-label="Следующее изображение">›</button></div><button type="button" data-photo-zoom aria-pressed="false">Масштаб</button></div><div class="photo-stage"><img alt=""></div></dialog>
 <template id="form-cons">
-<form class="request" action="feedback.php" method="post" data-type="Получить консультацию"><h3>Оставьте заявку</h3><p>И получите консультацию в течении часа</p>
-<label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
-<label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></template>
+<form class="request modal-request" action="feedback.php" method="post" data-type="Получить консультацию"><div class="modal-heading"><h3>Оставьте заявку</h3><p>И получите консультацию<br>в течении часа</p></div><div class="modal-fields">
+<label><span class="visually-hidden">Ваше имя</span><input placeholder="Ваше имя" name="username" autocomplete="name" required maxlength="100"></label>
+<label><span class="visually-hidden">Ваш телефон</span><input placeholder="Ваш телефон" type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></div></form></template>
 <template id="form-callback">
-<form class="request" action="feedback.php" method="post" data-type="Заказать звонок"><h3>Оставьте заявку</h3><p>И получите консультацию в течении часа</p>
-<label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
-<label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></template>
+<form class="request modal-request" action="feedback.php" method="post" data-type="Заказать звонок"><div class="modal-heading"><h3>Оставьте заявку</h3><p>И получите консультацию<br>в течении часа</p></div><div class="modal-fields">
+<label><span class="visually-hidden">Ваше имя</span><input placeholder="Ваше имя" name="username" autocomplete="name" required maxlength="100"></label>
+<label><span class="visually-hidden">Ваш телефон</span><input placeholder="Ваш телефон" type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></div></form></template>
 <template id="form-service">
-<form class="request" action="feedback.php" method="post" data-type="Заказать услугу"><h3>Оставьте заявку на услугу</h3><p>И получите консультацию в течении часа</p>
-<label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
-<label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></template>
+<form class="request modal-request" action="feedback.php" method="post" data-type="Заказать услугу"><div class="modal-heading"><h3>Оставьте заявку на услугу</h3><p>И получите консультацию<br>в течении часа</p></div><div class="modal-fields">
+<label><span class="visually-hidden">Ваше имя</span><input placeholder="Ваше имя" name="username" autocomplete="name" required maxlength="100"></label>
+<label><span class="visually-hidden">Ваш телефон</span><input placeholder="Ваш телефон" type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></div></form></template>
 <template id="form-getproject-price">
-<form class="request" action="feedback.php" method="post" data-type="Узнать стоимость моего проекта"><h3>Оставьте заявку на расчёт стоимости</h3><p>И получите консультацию в течении часа</p>
-<label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
-<label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></template>
+<form class="request modal-request modal-request-wide" action="feedback.php" method="post" data-type="Узнать стоимость моего проекта"><div class="modal-heading"><h3>Оставьте заявку на расчёт стоимости</h3><p>И получите консультацию<br>в течении часа</p></div><div class="modal-fields">
+<label><span class="visually-hidden">Ваше имя</span><input placeholder="Ваше имя" name="username" autocomplete="name" required maxlength="100"></label>
+<label><span class="visually-hidden">Ваш телефон</span><input placeholder="Ваш телефон" type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></div></form></template>
 </body></html>
