@@ -2,6 +2,40 @@ const requestDialog = document.querySelector('#request-dialog');
 const thanksDialog = document.querySelector('#thanks-dialog');
 const photoDialog = document.querySelector('#photo-dialog');
 const modalBody = document.querySelector('#modal-body');
+const promoDialog = document.querySelector('#promo-dialog');
+
+const promoStorageKey = 'proekt-gas-offer-seen';
+let promoDue = false;
+let promoShown = false;
+try {
+  promoShown = sessionStorage.getItem(promoStorageKey) === '1';
+} catch {
+  // The offer can still be shown once on this page when storage is unavailable.
+}
+
+function showPromoWhenAvailable() {
+  if (!promoDue || promoShown || document.hidden || document.querySelector('dialog[open]')) return;
+  promoDialog.showModal();
+  promoShown = true;
+  try {
+    sessionStorage.setItem(promoStorageKey, '1');
+  } catch {
+    // In-memory state is enough for the current page.
+  }
+}
+
+if (!promoShown) {
+  setTimeout(() => {
+    promoDue = true;
+    showPromoWhenAvailable();
+  }, 10000);
+  document.addEventListener('visibilitychange', showPromoWhenAvailable);
+  for (const dialog of [requestDialog, thanksDialog, photoDialog]) {
+    dialog.addEventListener('close', showPromoWhenAvailable);
+  }
+}
+
+
 
 const projectFilters = document.querySelector('.project-filters');
 const projectFilterButtons = [...projectFilters.querySelectorAll('[data-filter]')];
@@ -62,6 +96,7 @@ document.addEventListener('click', event => {
       subject.textContent = trigger.dataset.subject;
       form.querySelector('h3').after(subject);
     }
+    if (promoDialog.open) promoDialog.close();
     requestDialog.showModal();
     form.elements.username.focus();
   }
@@ -133,49 +168,9 @@ document.addEventListener('submit', async event => {
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const heroVideo = document.querySelector('.hero-video');
-const heroVideoControl = document.querySelector('.hero-video-control');
-
-function updateHeroVideoControl() {
-  heroVideoControl.textContent = heroVideo.paused ? 'Воспроизвести видео' : 'Пауза видео';
-}
-
-async function playHeroVideo() {
-  if (!heroVideo.getAttribute('src')) heroVideo.src = heroVideo.dataset.src;
-  try {
-    await heroVideo.play();
-  } catch {
-    updateHeroVideoControl();
-  }
-}
-
 heroVideo.addEventListener('playing', () => heroVideo.classList.add('is-playing'));
-heroVideo.addEventListener('play', updateHeroVideoControl);
-heroVideo.addEventListener('pause', updateHeroVideoControl);
-heroVideo.addEventListener('error', () => {
-  heroVideo.classList.remove('is-playing');
-  heroVideoControl.hidden = true;
-});
-heroVideoControl.addEventListener('click', () => {
-  if (heroVideo.paused) playHeroVideo();
-  else heroVideo.pause();
-});
-reduceMotion.addEventListener('change', event => {
-  if (event.matches) {
-    heroVideo.pause();
-    heroVideo.classList.remove('is-playing');
-  }
-});
-
-heroVideoControl.hidden = false;
-function startHeroVideo() {
-  const desktop = matchMedia('(min-width: 741px)').matches;
-  const connection = navigator.connection;
-  const slowConnection = connection?.saveData || /^(slow-)?2g$/.test(connection?.effectiveType || '');
-  if (desktop && !slowConnection && !reduceMotion.matches && !heroVideo.getAttribute('src')) playHeroVideo();
-}
-if (document.readyState === 'complete') startHeroVideo();
-else window.addEventListener('load', startHeroVideo, { once: true });
-
+heroVideo.addEventListener('error', () => heroVideo.classList.remove('is-playing'));
+if (!heroVideo.paused && heroVideo.readyState >= 3) heroVideo.classList.add('is-playing');
 
 const header = document.querySelector('.site-header');
 const menu = [...header.querySelectorAll('nav a')];

@@ -13,15 +13,14 @@
 </div></header>
 <main>
 <section class="hero">
-<video id="hero-video" class="hero-video" data-src="assets/hero-construction.mp4" poster="assets/bg-screen1.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
-<button class="hero-video-control" type="button" aria-controls="hero-video" hidden>Воспроизвести видео</button>
+<video id="hero-video" class="hero-video" src="assets/hero-construction.mp4" poster="assets/bg-screen1.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
 <div class="wrap hero-intro">
   <div class="hexagon">
     <h1>Проектирование зданий и инженерных систем</h1>
     <p class="lead">В Самарской и Оренбургской областях</p>
     <div class="hero-actions">
       <button class="button" type="button" data-request="cons">Обсудить проект</button>
-      <a href="#featured-projects">Смотреть работы</a>
+
     </div>
   </div>
 </div>
@@ -405,6 +404,13 @@
 </div></footer>
 <dialog id="request-dialog" aria-label="Заявка"><button type="button" class="close" data-close aria-label="Закрыть">×</button><div id="modal-body"></div></dialog>
 <dialog id="thanks-dialog" aria-labelledby="thanks-title"><button type="button" class="close" data-close aria-label="Закрыть">×</button><div class="thanks-content"><h2 id="thanks-title">Спасибо за заявку</h2><p>Наш специалист свяжется с Вами <br>в ближайшее время</p></div></dialog>
+<dialog id="promo-dialog" aria-labelledby="promo-title">
+  <button type="button" class="close" data-close aria-label="Закрыть" autofocus>×</button>
+  <div class="promo-content">
+    <h2 id="promo-title"><span class="promo-discount">Скидка 50%</span> на проектирование газоснабжения</h2>
+    <button class="button" type="button" data-request="service" data-subject="Проектирование газоснабжения — скидка 50%">Получить скидку</button>
+  </div>
+</dialog>
 <dialog id="photo-dialog" aria-label="Просмотр изображения"><button type="button" class="close" data-close aria-label="Закрыть">×</button><div class="photo-toolbar"><div class="photo-controls"><button type="button" data-photo-step="-1" aria-label="Предыдущее изображение">‹</button><span data-photo-count aria-live="polite"></span><button type="button" data-photo-step="1" aria-label="Следующее изображение">›</button></div><button type="button" data-photo-zoom aria-pressed="false">Масштаб</button></div><div class="photo-stage"><img alt=""></div></dialog>
 <template id="form-cons">
 <form class="request modal-request" action="feedback.php" method="post" data-type="Получить консультацию"><div class="modal-heading"><h3>Оставьте заявку</h3><p>И получите консультацию<br>в течении часа</p></div><div class="modal-fields">
