@@ -167,7 +167,14 @@ reduceMotion.addEventListener('change', event => {
 });
 
 heroVideoControl.hidden = false;
-if (!reduceMotion.matches) playHeroVideo();
+function startHeroVideo() {
+  const desktop = matchMedia('(min-width: 741px)').matches;
+  const connection = navigator.connection;
+  const slowConnection = connection?.saveData || /^(slow-)?2g$/.test(connection?.effectiveType || '');
+  if (desktop && !slowConnection && !reduceMotion.matches && !heroVideo.getAttribute('src')) playHeroVideo();
+}
+if (document.readyState === 'complete') startHeroVideo();
+else window.addEventListener('load', startHeroVideo, { once: true });
 
 
 const header = document.querySelector('.site-header');

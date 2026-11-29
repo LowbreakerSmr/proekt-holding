@@ -15,28 +15,31 @@
 <section class="hero">
 <video id="hero-video" class="hero-video" data-src="assets/hero-construction.mp4" poster="assets/bg-screen1.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
 <button class="hero-video-control" type="button" aria-controls="hero-video" hidden>Воспроизвести видео</button>
-<div class="wrap hero-grid"><div class="hexagon"><p class="strap">От замысла к воплощению за 10 дней</p><span class="hexagon-divider" aria-hidden="true"></span><h1>Проектирование объектов любой сложности</h1><p class="lead">В Самарской и Оренбургской областях</p><button class="button" type="button" data-request="cons" data-subject="">Получить консультацию</button></div>
-<form class="request" action="feedback.php" method="post" data-type="Первая форма"><h3>Оставьте заявку</h3><p>И получите расчёт и консультацию в течении часа</p>
-<label>Ваше имя<input name="username" autocomplete="name" required maxlength="100"></label>
-<label>Ваш телефон<input type="tel" name="phone" autocomplete="tel" required maxlength="32" pattern="[+0-9\(\) .\-]{7,32}"></label><button class="button">Оставить заявку</button><a class="privacy" href="assets/conf.pdf" target="_blank" rel="noopener">Политика конфиденциальности</a><p class="status" role="status"></p></form></div></section>
+<div class="wrap hero-intro">
+  <div class="hexagon">
+    <h1>Проектирование зданий и инженерных систем</h1>
+    <p class="lead">В Самарской и Оренбургской областях</p>
+    <div class="hero-actions">
+      <button class="button" type="button" data-request="cons">Обсудить проект</button>
+      <a href="#featured-projects">Смотреть работы</a>
+    </div>
+  </div>
+</div>
+</section>
 <section id="featured-projects" class="section featured-section"><div class="wrap">
 <div class="featured-heading"><h2>Избранные проекты</h2><a class="button" href="#s-portfolio">Все проекты</a></div>
 <div class="featured-grid">
   <a class="featured-project" href="#project-1">
     <img src="assets/project1-preview.jpg" alt="" loading="lazy">
-    <span>ТЦ «Столяров»</span>
+    <span><strong>ТЦ «Столяров»</strong><small>Архитектурно-строительная часть и инженерные сети</small></span>
   </a>
-  <a class="featured-project" href="#project-3">
-    <img src="assets/project3-preview.jpg" alt="" loading="lazy">
-    <span>СК «Олимпиец»</span>
-  </a>
-  <a class="featured-project" href="#project-4">
-    <img src="assets/project4-preview.jpg" alt="" loading="lazy">
-    <span>Жилой дом на Липовской</span>
+  <a class="featured-project" href="#project-9">
+    <img src="assets/project9-preview.jpg" alt="" loading="lazy">
+    <span><strong>Индустриальный колледж</strong><small>Реконструкция здания и электроснабжение</small></span>
   </a>
   <a class="featured-project" href="#project-6">
     <img src="assets/project6-preview.jpg" alt="" loading="lazy">
-    <span>Межрайонная поликлиника</span>
+    <span><strong>Межрайонная поликлиника</strong><small>Архитектурно-строительная часть и инженерные сети</small></span>
   </a>
 </div></div></section>
 <section id="facts" class="section "><div class="wrap"><h2>Факты в цифрах</h2><dl class="stats"><div><dt>Лет опыта работы</dt><dd class="fact-ring" style="--fact-progress: 25%"><span>25</span></dd></div><div><dt>Выполненных проектов</dt><dd class="fact-ring" style="--fact-progress: 50%"><span>185</span></dd></div><div><dt>Выигранных тендеров</dt><dd class="fact-ring" style="--fact-progress: 75%"><span>45</span></dd></div><div><dt>Более 15 высококвалифицированных сотрудников</dt><dd class="fact-ring" style="--fact-progress: 100%"><span>15</span></dd></div><div><dt>Процентов гарантия сроков</dt><dd class="fact-ring" style="--fact-progress: 100%"><span>100</span></dd></div></dl></div></section>
@@ -107,7 +110,9 @@
       <p class="project-category">Торговые и коммерческие</p>
       <h3>ТЦ "Столяров"</h3>
       <details class="project-details">
-        <summary>Какие работы выполнены</summary>
+        <summary>Смотреть кейс</summary>
+        <p class="case-task"><strong>Задача</strong> Разработать архитектурно-строительную часть торгового центра и проекты инженерных сетей.</p>
+        <p class="case-deliverables"><strong>Состав работ</strong></p>
         <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
         <button class="button" type="button" data-request="getproject-price" data-subject="ТЦ &quot;Столяров&quot;">Обсудить похожий проект</button>
       </details>
@@ -167,7 +172,9 @@
       <p class="project-category">Медицинские</p>
       <h3>Межрайонная поликлиника по ул. Пушкина</h3>
       <details class="project-details">
-        <summary>Какие работы выполнены</summary>
+        <summary>Смотреть кейс</summary>
+        <p class="case-task"><strong>Задача</strong> Спроектировать архитектурно-строительную часть и инженерные сети поликлиники по улице Пушкина.</p>
+        <p class="case-deliverables"><strong>Состав работ</strong></p>
         <ul><li>Проектирование архитектурно-строительной части.</li><li>Проектирование коммуникаций: газопровода, водоснабжения, канализации, отопления, вентиляции, электроснабжения.</li></ul>
         <button class="button" type="button" data-request="getproject-price" data-subject="Межрайонная поликлиника по ул. Пушкина">Обсудить похожий проект</button>
       </details>
@@ -203,7 +210,9 @@
       <p class="project-category">Общественные и спортивные</p>
       <h3>Индустриальный колледж по ул. 1 мая</h3>
       <details class="project-details">
-        <summary>Какие работы выполнены</summary>
+        <summary>Смотреть кейс</summary>
+        <p class="case-task"><strong>Задача</strong> Подготовить проект реконструкции здания колледжа по улице 1 Мая.</p>
+        <p class="case-deliverables"><strong>Состав работ</strong></p>
         <ul><li>Проект реконструкции здания.</li><li>Проектирование архитектурно-строительной части.</li><li>Проектирование электроснабжения.</li></ul>
         <button class="button" type="button" data-request="getproject-price" data-subject="Индустриальный колледж по ул. 1 мая">Обсудить похожий проект</button>
       </details>
