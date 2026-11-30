@@ -104,7 +104,7 @@ document.addEventListener('click', event => {
   const photo = event.target.closest('[data-photo]');
   if (photo && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
     event.preventDefault();
-    const group = photo.closest('.documents, .project');
+    const group = photo.closest('.documents, .project, .news-gallery');
     gallery = [...group.querySelectorAll('[data-photo]')];
     showPhoto(gallery.indexOf(photo));
     photoDialog.showModal();
@@ -179,8 +179,13 @@ const menuSections = menu.map(link => document.querySelector(link.hash));
 function updateMenu() {
   const edge = header.getBoundingClientRect().bottom + 12;
   let current = -1;
+  let nearestTop = -Infinity;
   for (const [index, section] of menuSections.entries()) {
-    if (section.getBoundingClientRect().top <= edge) current = index;
+    const top = section.getBoundingClientRect().top;
+    if (top <= edge && top > nearestTop) {
+      current = index;
+      nearestTop = top;
+    }
   }
   for (const [index, link] of menu.entries()) {
     if (index === current) link.setAttribute('aria-current', 'location');
@@ -218,10 +223,10 @@ const factObserver = new IntersectionObserver(([entry]) => {
   });
   const start = performance.now();
   function step(now) {
-    const progress = Math.min(1, (now - start) / 750);
+    const progress = Math.min(1, (now - start) / 2500);
     const eased = 1 - (1 - progress) ** 3;
     for (const { ring, node, value, percent } of values) {
-      ring.style.setProperty('--fact-progress', (percent * eased) + '%');
+      ring.style.setProperty('--fact-progress', String(percent * eased));
       node.textContent = Math.round(value * eased);
     }
     if (progress < 1) requestAnimationFrame(step);
