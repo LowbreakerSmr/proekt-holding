@@ -4,6 +4,8 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 
+require __DIR__ . '/feedback-guard.php';
+
 function respond(int $status, string $message): void
 {
     http_response_code($status);
@@ -20,6 +22,10 @@ function field(string $name): string
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Allow: POST');
     respond(405, 'Используйте форму на сайте.');
+}
+
+if ((int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 16384) {
+    respond(413, 'Заявка слишком большая. Проверьте поля формы.');
 }
 
 $name = field('username');
@@ -64,7 +70,9 @@ $headers = [
     'Content-Type' => 'text/plain; charset=UTF-8',
     'Content-Transfer-Encoding' => 'base64',
 ];
-if (!@mail($recipient, $encodedSubject, chunk_split(base64_encode($body)), $headers)) {
-    respond(503, 'Не удалось отправить заявку. Попробуйте позже или свяжитесь с нами по телефону.');
-}
-respond(200, 'Спасибо! Ваша заявка принята.');
+sendGuardedFeedback(
+    $digits,
+    $type,
+    $subject,
+    static fn (): bool => @mail($recipient, $encodedSubject, chunk_split(base64_encode($body)), $headers)
+);
